@@ -1,0 +1,18 @@
+# Terraform working directory
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.backup
+
+# Terraform variable files (may contain secrets)
+*.tfvars
+
+# Terraform crash logs
+crash.log
+
+# =====================
+# Editor / OS files
+# =====================
+.vscode/
+.DS_Store
